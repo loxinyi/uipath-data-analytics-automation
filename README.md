@@ -1,105 +1,79 @@
 # UiPath Data Analytics Automation
 
-**UiPath | RPA | Python | Pandas | Matplotlib | Seaborn**
+**UiPath Studio | Robotic Process Automation (RPA) | Python | Browser Automation | Outlook**
 
-## Project Overview
+## Overview
 
-This project explores the use of Robotic Process Automation (RPA) to automate repetitive tasks in a data analytics workflow.
+I learnt UiPath through the Programming for Data Analytics (ST1510) module at Singapore Polytechnic. The practical exercises introduced me to how RPA can be used to collect datasets, execute Python scripts and automate parts of the reporting process.
 
-I was introduced to UiPath through the Programming for Data Analytics (ST1510) module at Singapore Polytechnic, where I learnt how automation could be used for data collection, Python script execution, data visualisation and reporting.
+This repository documents four saved workflows from my coursework, including the activities configured in UiPath and the automation concepts behind them.
 
-The coursework focuses on how RPA can reduce manual work and make data analytics processes more efficient.
+## Workflow Overview
 
-## Project Objectives
+![Reconstructed workflow diagrams](diagrams/recovered_workflows.png)
 
-- Explore how RPA can automate repetitive data analytics tasks.
-- Learn how to automate dataset collection using browser automation.
-- Integrate Python scripts with UiPath workflows.
-- Automate data processing and visualisation.
-- Explore automated email reporting.
+The diagram was reconstructed from the original UiPath `Main.xaml` files. Each row represents a separate coursework workflow, rather than a single connected production pipeline.
 
-## Tools & Technologies
+## 1. Browser Automation and Data Collection
 
-| Tool | Purpose |
-|---|---|
-| UiPath Studio | Robotic Process Automation and workflow development |
-| Python | Data processing and analysis |
-| Pandas | Data cleaning and manipulation |
-| Matplotlib | Data visualisation |
-| Seaborn | Statistical visualisation |
-| Microsoft Outlook | Automated email reporting |
+### Graduate Employment Survey
 
-## Automation Workflow
+The `RPA for Python` workflow was configured to open the Graduate Employment Survey on Data.gov.sg using Chrome and click the CSV download button.
 
-```mermaid
-flowchart TD
-    A[Download Dataset] --> B[UiPath Workflow]
-    B --> C[Execute Python Script]
-    C --> D[Clean and Analyse Data]
-    D --> E[Generate Visualisations]
-    E --> F[Send Email Report]
-```
+![Recorded Graduate Employment Survey download target](screenshots/graduate_survey_download_target.png)
 
-## RPA Techniques Covered
+### Job-related Datasets
 
-### 1. Automated Data Collection
+The `Jobs` workflow contains browser activities targeting the download icons on two Kaggle dataset pages:
 
-Explored how UiPath browser automation and the App/Web Recorder can be used to download datasets without manually repeating the same browser actions.
+- [LinkedIn Job Postings (2023–2024)](https://www.kaggle.com/datasets/arshkon/linkedin-job-postings)
+- [Job Dataset](https://www.kaggle.com/datasets/ravindrasinghrana/job-description-dataset)
 
-### 2. Python Integration
+| LinkedIn job postings | Job Dataset |
+| --- | --- |
+| ![Recorded LinkedIn postings download target](screenshots/linkedin_jobs_download_target.png) | ![Recorded Job Dataset download target](screenshots/job_dataset_download_target.png) |
 
-Learnt how UiPath workflows can execute Python scripts to support data processing and analytical tasks.
+These screenshots were recovered from UiPath's saved design-time target images. They show the selected browser elements, not proof that downloads completed.
 
-### 3. Data Processing & Visualisation
+## 2. Python Integration and Reporting
 
-Explored how Python, Pandas, Matplotlib and Seaborn can be integrated into an automated analytics process to clean datasets and generate charts.
+The `PythonAutomate` workflow contains four sequential activities:
 
-### 4. Automated Email Reporting
+1. **Start Process** — launch a Python script synchronously.
+2. **Read Text File** — read the script's expected output into a variable.
+3. **Message Box** — display the retrieved result.
+4. **Send Outlook Desktop Mail Message** — configure an email using the result and a Graduate Employment Survey CSV attachment.
 
-Explored how UiPath can automate the distribution of analytical results and visualisations through Microsoft Outlook.
+The `Practical8Automate` workflow contains two activities: running a separate Python script synchronously and preparing an Outlook email. The saved email activity does not contain a configured attachment.
+
+These exercises introduced me to combining low-code automation with Python scripts and desktop applications.
 
 ## Business Applications
 
-The automation concepts explored in this coursework can be applied to different business processes, such as:
+- Automating repetitive data collection and file downloads.
+- Connecting existing Python scripts to an RPA workflow.
+- Reducing manual steps in preparing and distributing reports.
+- Supporting process improvement across different business functions.
 
-- Automating repetitive data collection.
-- Generating operational reports.
-- Reducing manual data processing.
-- Distributing analytical reports to stakeholders.
-- Supporting business process improvement.
+## What I Learnt
 
-## Key Learning Outcomes
+I learnt how UiPath uses activities and sequences to automate tasks across different applications. I also gained exposure to browser targeting, synchronous Python execution, reading output files and configuring automated emails.
 
-- Understanding the fundamentals of Robotic Process Automation.
-- Familiarity with UiPath Studio and workflow activities.
-- Understanding how RPA can work together with Python scripts.
-- Identifying repetitive tasks that could benefit from automation.
-- Understanding the potential of automation to improve operational efficiency.
+What I found interesting was how UiPath allows different tasks to be connected without having to write code for every step. Together with my separate Prefect automation project, this coursework helped me understand different approaches to automating data analytics and reporting.
 
-## Future Improvements
+## Limitations and Future Improvements
 
-- Implement error handling for more reliable workflows.
-- Automate recurring report generation.
-- Explore Microsoft Power Automate and Power Apps.
-- Apply RPA to real-world business processes.
+This is a coursework portfolio case study. The original workflow configurations and recorded browser targets were recovered, but the referenced Python scripts, generated charts and email delivery records were not available in the recovered files. The workflows have not been rerun for this repository.
 
-## Academic Context
+Future improvements include restoring the Python scripts, using configurable file paths, adding error handling and validating the complete workflow with a test email.
 
-This case study is based on Topic 8 of the Programming for Data Analytics (ST1510) module at Singapore Polytechnic.
+## Academic Context and Data Availability
 
-It documents my learning in RPA and data analytics automation. Original school teaching materials and restricted coursework files are not included.
-
-## Personal Reflection
-
-Learning UiPath introduced me to another way of automating tasks besides writing Python scripts. I found it interesting how different applications and processes could be connected through a single workflow.
-
-Together with my experience using Prefect, this coursework has strengthened my interest in process automation and how technology can help businesses reduce repetitive manual work.
+Based on Programming for Data Analytics (ST1510), Singapore Polytechnic. This repository contains a reconstructed workflow diagram and selected screenshots from the saved UiPath projects. Original teaching materials, datasets, personal file paths, email addresses and raw project archives are not included.
 
 ## Author
 
-**Lo Xin Yi**
-
-Diploma in Applied AI & Analytics  
-Singapore Polytechnic
+**Lo Xin Yi**  
+Diploma in Applied AI & Analytics, Singapore Polytechnic
 
 [LinkedIn](https://www.linkedin.com/in/loxinyi) | [GitHub](https://github.com/loxinyi)
