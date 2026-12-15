@@ -10,9 +10,14 @@ This repository documents four saved workflows from my coursework, including the
 
 ## Workflow Overview
 
-![Reconstructed workflow diagrams](diagrams/recovered_workflows.png)
+## Workflow Overview
 
-The diagram was reconstructed from the original UiPath `Main.xaml` files. Each row represents a separate coursework workflow, rather than a single connected production pipeline.
+| Workflow | Process |
+|---|---|
+| Data Collection | Open website → Download dataset |
+| Python Integration | Run Python script → Read results → Display results → Outlook email activity |
+| Practical 8 Automation | Run practical8.py → Outlook email activity |
+
 
 ## 1. Browser Automation and Data Collection
 
@@ -20,7 +25,7 @@ The diagram was reconstructed from the original UiPath `Main.xaml` files. Each r
 
 The `RPA for Python` workflow was configured to open the Graduate Employment Survey on Data.gov.sg using Chrome and click the CSV download button.
 
-![Recorded Graduate Employment Survey download target](screenshots/graduate_survey_download_target.png)
+![Recorded Graduate Employment Survey download target](graduate_survey_download_target.png)
 
 ### Job-related Datasets
 
@@ -31,9 +36,9 @@ The `Jobs` workflow contains browser activities targeting the download icons on 
 
 | LinkedIn job postings | Job Dataset |
 | --- | --- |
-| ![Recorded LinkedIn postings download target](screenshots/linkedin_jobs_download_target.png) | ![Recorded Job Dataset download target](screenshots/job_dataset_download_target.png) |
+| ![Recorded LinkedIn postings download target](linkedin_jobs_download_target.png) | ![Recorded Job Dataset download target](job_dataset_download_target.png) |
 
-These screenshots were recovered from UiPath's saved design-time target images. They show the selected browser elements, not proof that downloads completed.
+The screenshots above show the browser elements I selected in UiPath to automate dataset downloads. They were retrieved from my saved UiPath project files.
 
 ## 2. Python Integration and Reporting
 
